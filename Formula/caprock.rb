@@ -5,13 +5,13 @@
 class Caprock < Formula
   desc "Mission control for Claude Code — watch, control and orchestrate your sessions"
   homepage "https://caprock.dev"
-  version "0.216.1"
+  version "0.217.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dspv/caprock/releases/download/v0.216.1/caprock_0.216.1_darwin_amd64.tar.gz"
-      sha256 "3a537b59df6878f70f7dfa1f540a6772286e5c903208fee4aa6e912ee5151f4e"
+      url "https://github.com/dspv/caprock/releases/download/v0.217.0/caprock_0.217.0_darwin_amd64.tar.gz"
+      sha256 "800cdf82a10638ce191fabda186b02c139c44b961d2003567c16c24bc4db17e2"
 
       define_method(:install) do
         bin.install "caprock"
@@ -20,8 +20,8 @@ class Caprock < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dspv/caprock/releases/download/v0.216.1/caprock_0.216.1_darwin_arm64.tar.gz"
-      sha256 "876c26e912099e952c63565473424da6e45c7e9674eac0145d3d36dd72c10630"
+      url "https://github.com/dspv/caprock/releases/download/v0.217.0/caprock_0.217.0_darwin_arm64.tar.gz"
+      sha256 "53af13f2298efacf0659b3ab4748f0393ed8a5ac6c27fcf1ea7ae3330c66039d"
 
       define_method(:install) do
         bin.install "caprock"
@@ -33,8 +33,8 @@ class Caprock < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dspv/caprock/releases/download/v0.216.1/caprock_0.216.1_linux_amd64.tar.gz"
-      sha256 "d85f8a14fc1eebf7266687c9fee55c24f60df3adaa00eef2ae3bb6e8ea344380"
+      url "https://github.com/dspv/caprock/releases/download/v0.217.0/caprock_0.217.0_linux_amd64.tar.gz"
+      sha256 "bab7cbb5136afb41c31be0e9a600c04f87ccec66aa97cef1edc45186c24a53b5"
       define_method(:install) do
         bin.install "caprock"
         bin.install "caprock-hook"
@@ -42,8 +42,8 @@ class Caprock < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dspv/caprock/releases/download/v0.216.1/caprock_0.216.1_linux_arm64.tar.gz"
-      sha256 "2d59e59fb745701e5237e09d794f528a5a99db3046a88df1136f0e6886e63b8e"
+      url "https://github.com/dspv/caprock/releases/download/v0.217.0/caprock_0.217.0_linux_arm64.tar.gz"
+      sha256 "5dd13e2288e188b4d0f5f1586a004706aacd7e7b03eac5818aae96c56796871e"
       define_method(:install) do
         bin.install "caprock"
         bin.install "caprock-hook"
@@ -56,6 +56,8 @@ class Caprock < Formula
     <<~EOS
       Start it with:  caprock up
       Then open:      http://127.0.0.1:22776
+
+      Running coding agents in a team? Tell us what it would need: https://caprock.dev/brew/
     EOS
   end
 end
