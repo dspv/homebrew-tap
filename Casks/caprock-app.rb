@@ -6,8 +6,8 @@
 # `<<< notarized` (or `unnotarized`); app-release.sh keeps the one that
 # matches the build and removes the other, and the marker lines with them.
 cask "caprock-app" do
-  version "0.216.1"
-  sha256 "83080ee3910a60b6e0416732853bbf2ab67ca9d0ebb6a808e43ba36c29879159"
+  version "0.217.0"
+  sha256 "ef3b75c5b292e13b45e8301a128a738222209f125218833a35366bec84b7ff93"
 
   url "https://github.com/dspv/caprock/releases/download/v#{version}/Caprock_#{version}_universal.dmg"
   name "Caprock"
@@ -45,5 +45,7 @@ cask "caprock-app" do
     The app bundles the daemon from the same release. If the caprock formula
     is installed (brew install dspv/tap/caprock), the app starts that one
     instead, and `brew upgrade caprock` keeps it current.
+
+    Running coding agents in a team? Tell us what it would need: https://caprock.dev/brew/
   EOS
 end
