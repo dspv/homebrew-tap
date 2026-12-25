@@ -5,13 +5,13 @@
 class Caprock < Formula
   desc "Mission control for Claude Code — watch, control and orchestrate your sessions"
   homepage "https://caprock.dev"
-  version "0.244.1"
+  version "0.244.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dspv/caprock/releases/download/v0.244.1/caprock_0.244.1_darwin_amd64.tar.gz"
-      sha256 "546b9fa6d8e05085dde7d7ff3b18374b1291171f01002226d7e6ef30d10497a0"
+      url "https://github.com/dspv/caprock/releases/download/v0.244.2/caprock_0.244.2_darwin_amd64.tar.gz"
+      sha256 "de540b774e3b827b92638c27eece50e92a4aafff5b8e19bc49fdf9cf8f0bef26"
 
       define_method(:install) do
         bin.install "caprock"
@@ -20,8 +20,8 @@ class Caprock < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dspv/caprock/releases/download/v0.244.1/caprock_0.244.1_darwin_arm64.tar.gz"
-      sha256 "38886581bfcf8d279ffcc2f0c334675fdb90044ed2d9735934caef0e75ba5d24"
+      url "https://github.com/dspv/caprock/releases/download/v0.244.2/caprock_0.244.2_darwin_arm64.tar.gz"
+      sha256 "913b808e2bf82141251e772570383e8cd537803df8b2cb78ced8a3aab5ae3167"
 
       define_method(:install) do
         bin.install "caprock"
@@ -33,8 +33,8 @@ class Caprock < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dspv/caprock/releases/download/v0.244.1/caprock_0.244.1_linux_amd64.tar.gz"
-      sha256 "336a63be5a3a498f4ec901fb6cd47443c2ed16cab99fcde25ce77387bb28abb5"
+      url "https://github.com/dspv/caprock/releases/download/v0.244.2/caprock_0.244.2_linux_amd64.tar.gz"
+      sha256 "656290cda00c03d18471bd92f0b702146311a3ef96435ddbd6fa0b70d513ca0f"
       define_method(:install) do
         bin.install "caprock"
         bin.install "caprock-hook"
@@ -42,8 +42,8 @@ class Caprock < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dspv/caprock/releases/download/v0.244.1/caprock_0.244.1_linux_arm64.tar.gz"
-      sha256 "7b4622c3508e64d6ad454cc8a64b6031614cdacc5008fa09099442577ef4259c"
+      url "https://github.com/dspv/caprock/releases/download/v0.244.2/caprock_0.244.2_linux_arm64.tar.gz"
+      sha256 "ee1cf3c5ce4460fb402be8b2898ae4718098bfdb882d6db07752303b10271743"
       define_method(:install) do
         bin.install "caprock"
         bin.install "caprock-hook"
