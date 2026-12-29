@@ -6,8 +6,8 @@
 # `<<< notarized` (or `unnotarized`); app-release.sh keeps the one that
 # matches the build and removes the other, and the marker lines with them.
 cask "caprock-app" do
-  version "0.251.0"
-  sha256 "df1c2b62b1cf8578efdb12a3a1b64b0f21f4b2294edaf934a0ab673f7470bdeb"
+  version "0.252.0"
+  sha256 "4a725b8181c7fffbfd9e921d1fb056d23f1ef42654756b5808d3442717802833"
 
   url "https://github.com/dspv/caprock/releases/download/v#{version}/Caprock_#{version}_universal.dmg"
   name "Caprock"
